@@ -1,0 +1,12 @@
+local holsterableWeapons = {
+	-- GGC Custom Weapons -- Hand Guns
+	'WEAPON_GLOCK17',
+	'WEAPON_GLOCK18C',
+	'WEAPON_GLOCK22',
+	'WEAPON_DEAGLE',
+	'WEAPON_FNX45',
+	'WEAPON_M1911',
+    'WEAPON_GLOCK20',
+    'WEAPON_GLOCK19GEN4',
+    'WEAPON_BROWNING',
+}
